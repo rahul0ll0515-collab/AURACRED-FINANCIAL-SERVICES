@@ -3,7 +3,7 @@
 body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
 h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0}
 a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.logo{display:block;border-radius:50%;background:url(logo.png) 51% 77%/160% auto no-repeat;flex:none}
+.logo{display:block;border-radius:50%;background:url(logo.png) center/cover no-repeat;flex:none}
 nav{position:sticky;top:0;z-index:5;background:rgba(244,249,253,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:12px;height:64px}nav b{font-family:Sora;font-size:18px;color:var(--navy)}
 nav .logo{width:42px;height:42px}nav .sp{flex:1}nav a.l{text-decoration:none;font-weight:700;font-size:14px;color:var(--mut);margin-left:14px}
@@ -37,3 +37,8 @@ footer{padding:36px 0;background:#fff;border-top:1px solid var(--line);font-size
 footer .logo{width:56px;height:56px}footer .b{display:flex;gap:14px;align-items:center}
 @media(max-width:780px){.hero .wrap,.apply .wrap{grid-template-columns:1fr}.hero .logo{width:220px;order:-1}nav a.l{display:none}section{padding:48px 0}}
 .slot{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1.5px dashed #9db8dd;border-radius:16px;padding:14px 16px;cursor:pointer}.slot small{display:block;color:var(--mut);font-size:13px}.slot .ck{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#e6f0fb;color:var(--blue);font-weight:800;font-size:18px}.slot.done{border-style:solid;border-color:var(--teal);background:#effbfa}.slot.done .ck{background:var(--teal);color:#fff}.slots{display:grid;gap:10px;margin:22px 0}.bar{height:10px;background:#dbe7f3;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--teal));transition:width .25s}.up{max-width:720px}.up .sub{margin-bottom:18px}
+.pl{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:8px 16px;font-family:Sora,sans-serif;font-weight:800;font-size:16px}
+.pl img{height:28px;width:auto;display:block}.pl:not(.nologo) img+b{display:none}
+.hdfc b{color:#004c8f}.hdfc.nologo::before{content:"";width:14px;height:14px;background:#ed232a;outline:3px solid #004c8f;outline-offset:-1px}
+.icici b{color:#b02a30}.icici.nologo::before{content:"";width:14px;height:14px;border-radius:50%;background:#f37021}
+.nbfc b{background:linear-gradient(120deg,var(--navy),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
