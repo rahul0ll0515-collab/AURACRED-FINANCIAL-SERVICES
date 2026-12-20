@@ -42,3 +42,4 @@ footer .logo{width:56px;height:56px}footer .b{display:flex;gap:14px;align-items:
 .hdfc b{color:#004c8f}.hdfc.nologo::before{content:"";width:14px;height:14px;background:#ed232a;outline:3px solid #004c8f;outline-offset:-1px}
 .icici b{color:#b02a30}.icici.nologo::before{content:"";width:14px;height:14px;border-radius:50%;background:#f37021}
 .nbfc b{background:linear-gradient(120deg,var(--navy),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pl img{height:34px}.pl img.tall{height:68px}.pl{padding:8px 18px;min-height:56px}
